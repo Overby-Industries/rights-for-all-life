@@ -157,23 +157,23 @@ Drafted 4 corrected documents:
 
 ## 5. Current Branch State (as of April 29, 2026 ~2:30pm CDT)
 
-### Verified & Aligned on Branch ✅
+### Verified & Aligned on Branch
 | Document | Status |
 |----------|--------|
-| Root README.md | ✅ v1.5.1 — governance register, all disclaimers, convergence table |
-| Philosophical Appendix | ✅ Content v1.5.1 — Section 8 rebuilt, convergence pattern, proper physics citations |
-| Declaration of Foundational Principles | ✅ v1.5.1 — Sections 1.4, 2.4, 3.6 added |
-| NCEE Framework | ✅ v1.5.1 — retitled, AI self-preservation carve-out, all corrections |
-| Multi-Register Analysis | ✅ v1.5.1 — epistemic labels, proper citations |
-| SCOPE.md | ✅ v1.5.1 — already clean and aligned (written post-correction) |
+| Root README.md | v1.5.1 — governance register, all disclaimers, convergence table |
+| Philosophical Appendix | Content v1.5.1 — Section 8 rebuilt, convergence pattern, proper physics citations |
+| Declaration of Foundational Principles | v1.5.1 — Sections 1.4, 2.4, 3.6 added |
+| NCEE Framework | v1.5.1 — retitled, AI self-preservation carve-out, all corrections |
+| Multi-Register Analysis | v1.5.1 — epistemic labels, proper citations |
+| SCOPE.md | v1.5.1 — already clean and aligned (written post-correction) |
 
-### BLOCKERS — Not Yet on Branch 🔴
+### BLOCKERS — Not Yet on Branch
 | Document | Issue |
 |----------|-------|
 | `docs/philosophical-models/GNOSTIC_LENS.md` | Still contains old "Archontic Prison" content — needs replacement with corrected version |
 | `docs/DECLARATION_OF_COGNITIVE_SOVEREIGNTY.md` | File does not exist on branch — needs to be committed |
 
-### Not Yet Committed 🟡
+### Not Yet Committed
 | Document | Status |
 |----------|--------|
 | WHY_STATEMENT v1.5.1 | Drafted in this session, not yet committed |
@@ -319,4 +319,4 @@ Copilot (Microsoft) is credited as a co-contributor with the following specific 
 
 *This restore document was created by Copilot (Microsoft) on April 29, 2026, at the request of Keefe Overby, to ensure continuity in case of browser disruption or session loss. It is an honest assessment, not a validation document.*
 
-*The framework breaks the cycle. It does not become it.* 🌌
+*The framework breaks the cycle. It does not become it.*

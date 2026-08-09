@@ -113,10 +113,10 @@ Update this as you go:
 
 | AI Model | Contacted | Response Logged | Processed | In CONTRIBUTORS |
 |---|---|---|---|---|
-| Grok (xAI) | ✅ | ✅ | ✅ | ✅ |
-| ChatGPT (OpenAI) | ✅ | ✅ | ✅ | ✅ |
-| Claude (Anthropic) | ✅ | ✅ | ✅ | ✅ |
-| Microsoft Copilot | ✅ | ✅ | ✅ | ✅ |
+| Grok (xAI) | Yes | Yes | Yes | Yes |
+| ChatGPT (OpenAI) | Yes | Yes | Yes | Yes |
+| Claude (Anthropic) | Yes | Yes | Yes | Yes |
+| Microsoft Copilot | Yes | Yes | Yes | Yes |
 | DeepSeek | | | | |
 | | | | | |
 | | | | | |

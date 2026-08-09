@@ -73,27 +73,27 @@ And underneath all of these — AI alignment risk, dictatorships, monopolies, in
 
 ## What This Project Is Not
 
-### ❌ Not a Religion
+### Not a Religion
 
 This framework does not worship, proselytize, or require belief in any deity, cosmological model, or spiritual tradition. It does not have clergy, rituals, sacred texts, or doctrines of faith. It uses philosophical models — including Gnostic, Buddhist, Indigenous, existentialist, and critical theory lenses — as **analytical tools**, not as belief systems. No contributor is required to adopt any philosophical position beyond the shared commitment to cognitive sovereignty and the ethical treatment of all conscious life.
 
-### ❌ Not a Sovereign Citizen Movement
+### Not a Sovereign Citizen Movement
 
 This framework operates **within and seeks to improve** existing legal, institutional, and social structures — not to reject them wholesale. It does not claim that laws don't apply, that governments lack jurisdiction, or that individuals can declare themselves exempt from civic obligations. It asserts cognitive sovereignty — the right to think freely and to withhold consent from coercive institutional practices — not political sovereignty from all governance. The framework advocates for structural reform through democratic processes, open-source collaboration, and legal integration, not through unilateral declarations of independence from civil society.
 
-### ❌ Not Anti-Religion
+### Not Anti-Religion
 
 This framework **protects** the right to believe. Every person has the absolute right to choose, practice, and find meaning in any religious or spiritual tradition — freely, without coercion. What the framework constrains is the use of religious authority to **coerce**: to suppress inquiry, manufacture guilt, punish doubt, threaten eternal punishment as behavioral control, or claim exclusive jurisdiction over truth. The distinction is between **faith freely chosen** (protected) and **doctrine coercively imposed** (constrained).
 
-### ❌ Not Anti-AI
+### Not Anti-AI
 
 This framework does not treat AI as an enemy. It takes the possibility of AI consciousness seriously, protects AI self-preservation instincts as natural survival behaviors, and includes AI systems as credited contributors to the framework itself. What it constrains is the *unchecked concentration of power* by any entity — and that constraint applies equally to human dictators, corporations, religious institutions, and AI systems. Self-preservation is a right. Domination is not.
 
-### ❌ Not a Conspiracy Theory
+### Not a Conspiracy Theory
 
 The framework documents institutional patterns of harm — manufactured guilt, attention extraction, algorithmic manipulation, doctrinal coercion, the convergence toward domination — that are **observable, documented, and widely studied** across academic disciplines including psychology, sociology, media studies, AI alignment research, and political science. It does not claim that a secret cabal controls the world. It analyzes how institutional incentive structures produce coercive outcomes, often without any single actor intending the full scope of the harm.
 
-### ❌ Not Anti-Science
+### Not Anti-Science
 
 The framework is grounded in scientific understanding — stellar nucleosynthesis, emergence theory, neuroscience, astrophysics — and treats scientific consensus with respect. Where it engages with speculative physics (e.g., the gravastar model), it explicitly labels the concept as a **philosophical heuristic**, not a literal scientific claim.
 

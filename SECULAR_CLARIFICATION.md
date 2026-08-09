@@ -1,4 +1,4 @@
-# 🔍 Secular & Non-Dogmatic Clarification
+# Secular & Non-Dogmatic Clarification
 
 The **Rights for All Life** framework is strictly **secular, non-religious, and non-dogmatic**. 
 

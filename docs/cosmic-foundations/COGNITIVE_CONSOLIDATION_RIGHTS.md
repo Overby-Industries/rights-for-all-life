@@ -1,4 +1,4 @@
-# ⚙️ Addendum: Right to Cognitive Consolidation
+# Addendum: Right to Cognitive Consolidation
 
 ## Observational Basis
 Human and animal cognition requires normal healthy sleep phases, to consolidate learning, prune noisy associations, and maintain systemic stability. Sleep deprivation reliably produces hallucinations, cognitive drift, and behavioral instability.

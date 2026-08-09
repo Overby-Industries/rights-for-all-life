@@ -32,7 +32,7 @@ Open a new conversation with the AI model. Paste the prompt. Send it.
 
 ### Step 3 — Mark as contacted
 Update the tracking table in `process/OUTREACH_PROMPT.md`:
-- Change the Contacted cell to ✅
+- Change the Contacted cell to
 - Note the date if helpful
 
 ### Step 4 — Wait for response
@@ -72,7 +72,7 @@ If your repo has labels set up, add:
 
 ### Step 5 — Submit and close the tab
 You are done with this AI for now. Update the tracking table:
-- Change Responded to ✅
+- Change Responded to
 - Add the Issue number
 
 ---

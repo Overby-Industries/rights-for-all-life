@@ -1,4 +1,4 @@
-# ⚛️ Addendum: The Physics of Sovereignty (Temporal Autonomy)
+# Addendum: The Physics of Sovereignty (Temporal Autonomy)
 
 ## Observational Basis
 General Relativity demonstrates that **gravity warps time**. Massive objects create gravitational wells where time flows at a different rate relative to external observers. This is not metaphor; it is measurable physical reality.
