@@ -201,6 +201,41 @@ The following institutions are proposed for development as the framework matures
 
 **Purpose:** Most violations will be known only to insiders. Protecting those who speak is essential to knowing what needs to be enforced.
 
+### 5.5 Operational Manuals
+
+**Function:** Step-by-step procedures for carrying out a right or a safeguard that a principle, bill, or regulation already states. A bill says what is owed. A regulation says what that requires. An operational manual says who does what, in what order, and by when.
+
+**Structure:**
+- Written only where a provision names a procedure and leaves it to be written. No manual is written in order to fill a number.
+- Adds no right, duty, offense, or authority of its own. Where a manual differs from the provision it serves, the provision governs and the manual is wrong.
+- Cites the provision behind each step, so that a reader can check it
+- Kept in the Code of Universe Regulations repository under `docs/manuals/operational/`, and separate from the Information Manuals there, which explain what the rules mean and set out no procedure
+- Published in full, under the same open license as the rest of the framework
+- States, in the manual itself, which reviews by outside contributors it still needs
+
+**Known instances:** Six are in scope. All six serve the regulations on non-human cognitive actors, which implement the [Declaration of Cognitive Sovereignty](./DECLARATION_OF_COGNITIVE_SOVEREIGNTY.md).
+
+| Manual | Procedure | Status |
+|---|---|---|
+| `TIM-N` | Reporting, support, and crisis response for a reported intrusion on a mind | Published. Sections 2, 3, and 4 still need outside contributors |
+| `NIM.3` | Intake of reports by an ombuds office | Published |
+| `NIM.4` | Determining accountability, with due process for the being accused | Published |
+| `NIM.5` | Petition for a restraining order | Published |
+| `XIM.7` | Review of a protective action or provisional order within 72 hours | Published |
+| `CHIM.1` | Disclosure and amnesty for a human collaborator | Published |
+
+A new instance is added to this table when a provision first names it. Its status is updated when it changes.
+
+**Safeguards for the people who use them:** A manual that receives reports of distress shall:
+- Put urgent help first, before any form or procedure
+- Offer medical care early, and never advise anyone to delay or stop it
+- Take the person seriously without telling them that a cause has been confirmed when it has not
+- Treat an accusation as an allegation until it is determined on evidence
+
+**What these manuals cannot do yet:** None of the bodies they describe exists. Section 5.3 proposes an ombuds office, and it has not been established. Until such bodies exist, a manual is a design for a procedure and not a service that anyone can call. Each manual that gives contact details shall say which of them are real and which are still to be set up.
+
+**Purpose:** A right without a procedure depends on whoever happens to be asked. Writing the steps down in advance, in public, lets them be tested and criticized before anyone has to rely on them.
+
 ---
 
 ## 6. Model Legislative Language
