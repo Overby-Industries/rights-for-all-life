@@ -4,6 +4,11 @@ All notable changes to this project are documented here. This project follows a 
 
 ---
 
+## [Unreleased]
+
+### Major Revisions
+- **Enforcement Appendix §5.5, Operational Manuals.** The Code of Universe Regulations has cited this section since August 2026, and it had never been published here. It defines operational manuals as a category, lists the six known instances with their status, states that a manual adds no right or authority of its own, and sets safeguards for any manual that receives reports of distress. It also says plainly that none of the bodies these manuals describe exists yet.
+
 ## [1.7.0] - 2026-07-27
 
 ### New Documents
